@@ -2,9 +2,7 @@
 
 A Claude Code mod that adds a band above the prompt showing how much of your plan you've used, and how full the conversation's context is:
 
-```
-5h ━──────── 6% ↻ 2h 54m    Week ━──────── 7% ↻ 5d 3h    Ctx ━──────── 12% 116k/1M
-```
+![The usage band: 5-hour and weekly usage bars with reset countdowns, and context fill, in the default line style and the blocks style](docs/preview.png)
 
 - **5h** and **Week**: your plan's 5-hour and weekly usage limits, with a countdown to each reset.
 - **Ctx**: how full the current conversation's context window is, as a percentage and in tokens.
