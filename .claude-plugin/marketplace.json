@@ -1,0 +1,12 @@
+{
+  "name": "claude-usage-band",
+  "description": "A Claude Code band showing plan usage limits and context fill above the prompt",
+  "owner": { "name": "ravisekharg", "url": "https://github.com/ravisekharg" },
+  "plugins": [
+    {
+      "name": "usage-band",
+      "source": "./",
+      "description": "A band above the prompt: 5-hour and weekly plan usage with reset countdowns, and context window fill"
+    }
+  ]
+}

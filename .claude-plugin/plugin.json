@@ -1,0 +1,66 @@
+{
+  "name": "usage-band",
+  "version": "0.2.0",
+  "description": "A band above the prompt: 5-hour and weekly plan usage with reset countdowns, and context window fill",
+  "author": {
+    "name": "ravisekharg",
+    "url": "https://github.com/ravisekharg"
+  },
+  "repository": "https://github.com/ravisekharg/claude-usage-band",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "showFiveHour": {
+      "type": "boolean",
+      "title": "Show 5-hour limit",
+      "description": "Show the 5-hour plan usage and its reset countdown",
+      "default": true
+    },
+    "showWeek": {
+      "type": "boolean",
+      "title": "Show weekly limit",
+      "description": "Show the weekly plan usage and its reset countdown",
+      "default": true
+    },
+    "showContext": {
+      "type": "boolean",
+      "title": "Show context",
+      "description": "Show how full the conversation's context window is",
+      "default": true
+    },
+    "barLength": {
+      "type": "number",
+      "title": "Bar length",
+      "description": "How many characters long each bar is (3 to 30)",
+      "default": 8,
+      "min": 3,
+      "max": 30
+    },
+    "barStyle": {
+      "type": "string",
+      "title": "Bar style",
+      "description": "line draws ━━──, blocks draws ██░░",
+      "default": "line",
+      "options": [
+        "line",
+        "blocks"
+      ]
+    },
+    "warnAt": {
+      "type": "number",
+      "title": "Amber from (%)",
+      "description": "A bar turns amber at this percentage",
+      "default": 60,
+      "min": 1,
+      "max": 100
+    },
+    "dangerAt": {
+      "type": "number",
+      "title": "Red from (%)",
+      "description": "A bar turns red at this percentage",
+      "default": 85,
+      "min": 1,
+      "max": 100
+    }
+  }
+}
